@@ -226,3 +226,6 @@ detecxa/
 
 ## 📄 License
 This project is licensed under the MIT License.
+
+# DeteCxa
+DeteCxa – Modern Web Application
