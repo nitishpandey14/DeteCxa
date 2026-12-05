@@ -149,7 +149,7 @@ cd ..
 ```powershell
 backend\venv\Scripts\python.exe backend/run.py
 ```
-
+git add README.md
 ### 2. Start Vite Frontend (Port 5173)
 In a separate terminal window:
 ```powershell
