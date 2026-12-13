@@ -1,0 +1,16 @@
+
+[project]
+name = "detecxa-backend"
+version = "0.1.0"
+description = "DeteCxa Flask Backend"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "flask",
+]
+
+[dependency-groups]
+dev = [
+    "workers-py",
+    "workers-runtime-sdk",
+]
